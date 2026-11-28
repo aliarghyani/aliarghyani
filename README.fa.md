@@ -6,7 +6,7 @@
 
 <h1>علی ارغیانی</h1>
 
-<h3>مهندس فرانت‌اند | راهکارهای مبتنی بر هوش مصنوعی و خودکارسازی گردش‌کارها</h3>
+<h3>مهندس فرانت‌اند | توسعه با کمک هوش مصنوعی و خودکارسازی گردش‌کارها</h3>
 
 <p><strong>بهبود فرایندها · تحلیل عملکرد عملیاتی · توسعه همراه با بازبینی انسانی</strong></p>
 
@@ -15,7 +15,7 @@
 <p>تخصص من در نقطه اتصال مهندسی فرانت‌اند، تحلیل عملیات و توسعه نرم‌افزار به کمک هوش مصنوعی قرار دارد؛ جایی که مسائل واقعی کسب‌وکار به راهکارهایی کاربردی و قابل نگهداری تبدیل می‌شوند.</p>
 
 <p>
-<a href="https://aliarghyani.vercel.app/fa"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-0F766E?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="مشاهده وب‌سایت و نمونه‌کارها" /></a>
+<a href="https://aliarghyani.ir/fa"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-0F766E?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="مشاهده وب‌سایت و نمونه‌کارها" /></a>
 <a href="https://www.linkedin.com/in/aliarghyani/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="ارتباط در لینکدین" /></a>
 </p>
 
@@ -59,7 +59,7 @@
 
 <p>در همکاری موقت و پاره‌وقت با <span dir="ltr">DigiHinet</span> نیز در گفت‌وگوهای فنی و کسب‌وکاری مشارکت داشته‌ام. خودکارسازی گردش‌کارها و طراحی راهکارهای گسترده‌تر از حوزه‌هایی هستند که همچنان به‌صورت هدفمند در آن‌ها در حال توسعه تجربه‌ام هستم.</p>
 
-<p><strong><a href="https://aliarghyani.vercel.app/fa#projects">مشاهده نمونه‌کارها، جزئیات پروژه‌ها و نقش من در وب‌سایت شخصی</a></strong></p>
+<p><strong><a href="https://aliarghyani.ir/fa#projects">مشاهده نمونه‌کارها، جزئیات پروژه‌ها و نقش من در وب‌سایت شخصی</a></strong></p>
 
 <h2>پروژه‌های عمومی منتخب</h2>
 
@@ -73,7 +73,7 @@
 
 <p>کد همین وب‌سایت شخصی: محتوای فارسی و انگلیسی، تغییر پوسته، وبلاگ با <span dir="ltr">Nuxt Content</span>، داده‌های ساختاریافته رزومه و تولید خروجی <span dir="ltr">PDF</span>. یک برنامه قابل بررسی با نسخه آنلاین، نه صرفاً یک قالب نمایشی.</p>
 
-<p><a href="https://aliarghyani.vercel.app/fa">مشاهده نسخه فارسی وب‌سایت</a> · <a href="https://github.com/aliarghyani/nuxt-portfolio">مشاهده کد پروژه</a></p>
+<p><a href="https://aliarghyani.ir/fa">مشاهده نسخه فارسی وب‌سایت</a> · <a href="https://github.com/aliarghyani/nuxt-portfolio">مشاهده کد پروژه</a></p>
 
 <hr />
 
@@ -108,7 +108,7 @@
 <div align="center">
 
 <p><strong>برای مطالعه تجربه‌های واقعی، جزئیات پروژه‌ها و سوابق حرفه‌ای:</strong></p>
-<p><a href="https://aliarghyani.vercel.app/fa">وب‌سایت شخصی</a> · <a href="https://www.linkedin.com/in/aliarghyani/">لینکدین</a></p>
+<p><a href="https://aliarghyani.ir/fa">وب‌سایت شخصی</a> · <a href="https://www.linkedin.com/in/aliarghyani/">لینکدین</a></p>
 
 </div>
 
@@ -142,7 +142,7 @@
 <p>اگر می‌خواهید با تجربه‌ها، پروژه‌ها و شیوه کار من بیشتر آشنا شوید، <strong>وب‌سایت شخصی</strong> را ببینید. برای ارتباط حرفه‌ای و بررسی سوابق کامل‌تر، از <strong>لینکدین</strong> استفاده کنید.</p>
 
 <p>
-<a href="https://aliarghyani.vercel.app/fa"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO-0F766E?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="مشاهده نمونه‌کارها" /></a>
+<a href="https://aliarghyani.ir/fa"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO-0F766E?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="مشاهده نمونه‌کارها" /></a>
 <a href="https://www.linkedin.com/in/aliarghyani/"><img src="https://img.shields.io/badge/LET'S_CONNECT-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="ارتباط در لینکدین" /></a>
 </p>
 
