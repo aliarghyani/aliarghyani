@@ -10,7 +10,7 @@
 I connect frontend engineering, operational analysis, and AI-assisted development to turn real business problems into maintainable software.
 
 <p>
-  <a href="https://aliarghyani.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio" /></a>
+  <a href="https://aliarghyani.ir/"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio" /></a>
   <a href="https://www.linkedin.com/in/aliarghyani/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 </p>
 
@@ -42,7 +42,7 @@ I approach software through the underlying workflow, not only the interface:
 
 **Business problem discovery · Advisory work** — I have also contributed to temporary, part-time technical and business discussions at DigiHinet. Broader workflow automation and solution design remain areas I am actively developing.
 
-**→ [See selected work and full project context on my portfolio](https://aliarghyani.vercel.app/#projects)**
+**→ [See selected work and full project context on my portfolio](https://aliarghyani.ir/#projects)**
 
 ## Selected public repositories
 
@@ -54,7 +54,7 @@ A curated selection from my public code. These projects demonstrate **frontend d
 
 The source behind this website: bilingual content, theme switching, Nuxt Content blog, typed résumé data, and a PDF export workflow. A complete, inspectable application rather than a framework demo.
 
-[Live portfolio](https://aliarghyani.vercel.app/) · [Source code](https://github.com/aliarghyani/nuxt-portfolio)
+[Live portfolio](https://aliarghyani.ir/) · [Source code](https://github.com/aliarghyani/nuxt-portfolio)
 
 ---
 
@@ -88,7 +88,7 @@ A local Persian audio-processing pipeline with input integrity checks, resumable
 
 <div align="center">
 
-**For full project stories and professional context, start here: [Portfolio](https://aliarghyani.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aliarghyani/)**
+**For full project stories and professional context, start here: [Portfolio](https://aliarghyani.ir/) · [LinkedIn](https://www.linkedin.com/in/aliarghyani/)**
 
 </div>
 
@@ -118,7 +118,7 @@ A local Persian audio-processing pipeline with input integrity checks, resumable
 
 For the fuller story, visit my **portfolio** for projects and approach, or **LinkedIn** for experience and professional connections.
 
-<a href="https://aliarghyani.vercel.app/"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="View portfolio" /></a>
+<a href="https://aliarghyani.ir/"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="View portfolio" /></a>
 <a href="https://www.linkedin.com/in/aliarghyani/"><img src="https://img.shields.io/badge/LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 
 </div>
